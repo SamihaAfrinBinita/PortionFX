@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="480.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.AdminDashboardController">
+
+    <!-- ===== TOP BAR ===== -->
+    <HBox layoutX="-2.0" prefHeight="60" prefWidth="707.0" spacing="10" style="-fx-background-color: #6c5f8d; -fx-padding: 15;">
+        <Label style="-fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold;" text="Admin Dashboard" />
+    </HBox>
+
+    <!-- ===== SIDEBAR ===== -->
+    <VBox layoutX="0" layoutY="60" prefHeight="420.0" prefWidth="170" spacing="12" style="-fx-background-color: #4b3f6e; -fx-padding: 20;">
+        <Label style="-fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold;" text="Menu" />
+
+        <Button fx:id="btnDashboard" prefWidth="150" style="-fx-background-color: #3498DB; -fx-text-fill: white;" text="Dashboard" />
+
+        <Button fx:id="btnDonors" prefHeight="32.0" prefWidth="150" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-border-color: white;" text="Donors" />
+
+        <Button fx:id="btnVolunteers" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-text-fill: white;" text="Volunteers" />
+
+        <Button fx:id="btnNotifications" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-text-fill: white;" text="🔔 Notifications" />
+
+        <Button fx:id="btnSendNotification" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-text-fill: white;" text="✉ Send Notification" />
+
+        <Button fx:id="btnEnhancedLeaderboard" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-text-fill: white;" text="🏆 Enhanced Leaderboard" />
+
+        <Button fx:id="btnReports" prefWidth="150" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-border-color: white;" text="Reports" />
+
+        <Button fx:id="btnSettings" prefWidth="150" style="-fx-background-color: transparent; -fx-text-fill: white; -fx-border-color: white;" text="Settings" />
+
+        <Button fx:id="btnLogout" prefWidth="150" style="-fx-background-color: #E74C3C; -fx-text-fill: white;" text="Logout" />
+    </VBox>
+
+    <!-- ===== MAIN CONTENT AREA ===== -->
+    <AnchorPane layoutX="170" layoutY="60" prefHeight="420.0" prefWidth="531.0" style="-fx-background-color: #ECF0F1;">
+        <Label layoutX="135.0" layoutY="150.0" prefHeight="67.0" prefWidth="289.0" style="-fx-font-size: 20px; -fx-text-fill: #2C3E50;" text="Welcome to Admin Dashboard!" textAlignment="CENTER" />
+    </AnchorPane>
+
+</AnchorPane>

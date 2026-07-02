@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="160.0" prefWidth="490.0" style="-fx-background-color: #ffffff; -fx-background-radius: 5; -fx-border-color: #4b3f6e; -fx-border-radius: 5;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.NotificationItemController">
+    <children>
+        <Text fx:id="txtDonationType" layoutX="20.0" layoutY="22.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Donation type">
+            <font><Font name="System Italic" size="13.0" /></font>
+        </Text>
+        <Text fx:id="txtStatus" layoutX="434.0" layoutY="20.0" strokeType="OUTSIDE" strokeWidth="0.0" text="status" />
+        <Text fx:id="txtTitle" layoutX="24.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Your Request" />
+        <Text fx:id="txtMessage" layoutX="24.0" layoutY="62.0" strokeType="OUTSIDE" strokeWidth="0.0" text="product info" />
+        <Text fx:id="txtDonorName" layoutX="24.0" layoutY="86.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Donor name" />
+        <Text fx:id="txtTimestamp" layoutX="24.0" layoutY="102.0" strokeType="OUTSIDE" strokeWidth="0.0" text="msg from donor" />
+        <Button layoutX="383.0" layoutY="30.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="88.0" style="-fx-background-color: #4cbb17; -fx-background-radius: 0;" text="Accept" textFill="WHITE">
+            <font><Font name="System Bold" size="12.0" /></font>
+        </Button>
+        <Button layoutX="383.0" layoutY="70.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="88.0" style="-fx-background-color: red; -fx-background-radius: 0;" text="Decline" textFill="WHITE">
+            <font><Font name="System Bold" size="12.0" /></font>
+        </Button>
+        <Button layoutX="383.0" layoutY="111.0" mnemonicParsing="false" prefHeight="37.0" prefWidth="88.0" style="-fx-background-color: #ba96c1; -fx-background-radius: 0;" text="Message" />
+    </children>
+</AnchorPane>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="mainPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="445.0" prefWidth="600.0" style="-fx-background-color: #dfe1ff;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.VolunteerDashboardController">
+    <children>
+        <AnchorPane layoutX="-6.0" layoutY="-7.0" opacity="0.88" prefHeight="70.0" prefWidth="606.0" style="-fx-background-color: #4b3f6e;">
+            <children>
+                <Text fill="WHITE" layoutX="25.0" layoutY="40.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome back, 👋">
+                    <font>
+                        <Font name="System Bold Italic" size="24.0" />
+                    </font>
+                </Text>
+                <Text fill="WHITE" layoutX="38.0" layoutY="52.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Thank you for making a difference in your community">
+                    <font>
+                        <Font name="Cambria" size="12.0" />
+                    </font>
+                </Text>
+            </children>
+        </AnchorPane>
+        <AnchorPane layoutX="-4.0" layoutY="63.0" prefHeight="382.0" prefWidth="152.0" style="-fx-background-color: #4b3f6e;">
+            <children>
+                <Button fx:id="btnLogout" layoutX="10.0" layoutY="239.0" mnemonicParsing="false" onAction="#handleLogoutClick" prefHeight="25.0" prefWidth="135.0" style="-fx-background-color: red;" text="Logout" textFill="WHITE">
+                    <font>
+                        <Font name="Cambria" size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnProfile" layoutX="10.0" layoutY="202.0" mnemonicParsing="false" onAction="#handleProfileClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="Profile" textFill="WHITE">
+                    <font>
+                        <Font name="Calibri" size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnHistory" layoutX="10.0" layoutY="165.0" mnemonicParsing="false" onAction="#handleHistoryClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="History" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnLeaderboard" layoutX="10.0" layoutY="128.0" mnemonicParsing="false" onAction="#handleLeaderboardClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="Leaderboard" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnHome" layoutX="10.0" layoutY="17.0" mnemonicParsing="false" onAction="#handleHomeClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="Home" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnAssignDonations" layoutX="10.0" layoutY="54.0" mnemonicParsing="false" onAction="#handleAssignedDonationsClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="Assigned Donations" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="12.0" />
+                    </font>
+                </Button>
+                <Button fx:id="btnNewRequests" layoutX="10.0" layoutY="91.0" mnemonicParsing="false" onAction="#handleNewRequestsClick" prefHeight="32.0" prefWidth="135.0" style="-fx-background-color: #ba96c1; -fx-border-color: d0e3ff;" text="New Requests" textFill="WHITE">
+                    <font>
+                        <Font name="Cambria Bold" size="14.0" />
+                    </font>
+                </Button>
+            </children>
+        </AnchorPane>
+        <Text fill="WHITE" layoutX="448.0" layoutY="420.0" strokeType="OUTSIDE" strokeWidth="0.0" text="🍽 PortionFX">
+            <font>
+                <Font name="Cambria" size="24.0" />
+            </font>
+        </Text>
+        <Text layoutX="198.0" layoutY="246.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome To Volunteer Dashboard">
+            <font>
+                <Font size="22.0" />
+            </font>
+        </Text>
+        <!-- Dashboard Stats (aligned with donor dashboard style) -->
+        <AnchorPane layoutX="190.0" layoutY="101.0" prefHeight="50.0" prefWidth="392.0">
+            <children>
+                <!-- Total Deliveries -->
+                <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="50.0" prefWidth="95.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Text fx:id="txtTotalDeliveries" layoutX="44.0" layoutY="36.0" text="0">
+                            <font>
+                                <Font name="Cambria Bold" size="12.0" />
+                            </font>
+                        </Text>
+                        <Text layoutX="4.0" layoutY="19.0" text="Total Deliveries" />
+                    </children>
+                </AnchorPane>
+                <!-- Collected -->
+                <AnchorPane layoutX="101.0" layoutY="0.0" prefHeight="50.0" prefWidth="95.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Text fx:id="txtCollectedCount" layoutX="46.0" layoutY="35.0" text="0">
+                            <font>
+                                <Font name="Cambria Bold" size="12.0" />
+                            </font>
+                        </Text>
+                        <Text layoutX="25.0" layoutY="19.0" text="Collected" />
+                    </children>
+                </AnchorPane>
+                <!-- Pending -->
+                <AnchorPane layoutX="202.0" layoutY="0.0" prefHeight="50.0" prefWidth="95.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Text fx:id="txtPendingCount" layoutX="44.0" layoutY="34.0" text="0">
+                            <font>
+                                <Font name="Cambria Bold" size="12.0" />
+                            </font>
+                        </Text>
+                        <Text layoutX="26.0" layoutY="18.0" text="Pending" />
+                    </children>
+                </AnchorPane>
+                <!-- Distributed -->
+                <AnchorPane layoutX="303.0" layoutY="0.0" prefHeight="50.0" prefWidth="95.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Text fx:id="txtDistributedCount" layoutX="44.0" layoutY="34.0" text="0">
+                            <font>
+                                <Font name="Cambria Bold" size="12.0" />
+                            </font>
+                        </Text>
+                        <Text layoutX="18.0" layoutY="18.0" text="Distributed" />
+                    </children>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+        <!-- Recent Activity Section -->
+        <Text layoutX="198.0" layoutY="190.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Recent Activity">
+            <font>
+                <Font name="Cambria Bold" size="16.0" />
+            </font>
+        </Text>
+        <AnchorPane layoutX="182.0" layoutY="202.0" prefHeight="180.0" prefWidth="392.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+            <children>
+                <ScrollPane fitToWidth="true" hbarPolicy="NEVER" layoutX="10.0" layoutY="2.0" prefHeight="171.0" prefWidth="372.0" style="-fx-background-color: transparent; -fx-background-radius: 10;" vbarPolicy="AS_NEEDED">
+                    <content>
+                        <VBox fx:id="volRecentActivityBox" spacing="8" style="-fx-padding: 6;" />
+                    </content>
+                </ScrollPane>
+            </children>
+        </AnchorPane>
+        <Button fx:id="btnNotification" layoutX="550.0" layoutY="19.0" style="-fx-background-color: #2ECC71; -fx-text-fill: white;" text="🔔" textFill="#ffdd00" />
+    </children>
+</AnchorPane>

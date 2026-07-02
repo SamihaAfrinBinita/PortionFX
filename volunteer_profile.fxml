@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.VolunteerProfileController">
+    <children>
+        <AnchorPane prefHeight="200.0" prefWidth="600.0" style="-fx-background-color: #ba96c1;">
+            <children>
+                <ScrollPane prefHeight="400.0" prefWidth="600.0" />
+            </children>
+        </AnchorPane>
+        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #dfe1ff;">
+            <children>
+                <AnchorPane layoutX="-17.0" prefHeight="400.0" prefWidth="600.0">
+                    <children>
+                        <AnchorPane layoutX="-1.0" layoutY="201.0" prefHeight="200.0" prefWidth="200.0" />
+                        <Button fx:id="btnEditProfile" layoutX="266.0" layoutY="307.0" mnemonicParsing="false" onAction="#handleEditProfileClick" prefHeight="35.0" prefWidth="97.0" style="-fx-background-color: #4b3f6e; -fx-background-radius: 6;" text="Edit Profile" textFill="#ffffff" />
+                    </children>
+                </AnchorPane>
+                <!-- Profile Info -->
+                <AnchorPane layoutX="33.0" layoutY="23.0" prefHeight="99.0" prefWidth="526.0" style="-fx-background-color: ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Circle fill="DODGERBLUE" layoutX="40.0" layoutY="49.0" radius="27.0" stroke="TRANSPARENT" strokeType="INSIDE" style="-fx-fill: #ba96c1;" />
+                        <Text fx:id="txtName" layoutX="95.0" layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name">
+                            <font>
+                                <Font name="System Bold" size="22.0" />
+                            </font>
+                        </Text>
+                        <Text fx:id="txtNumber" layoutX="96.0" layoutY="75.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number">
+                            <font>
+                                <Font size="11.0" />
+                            </font>
+                        </Text>
+                        <Text fx:id="txtEmail" layoutX="96.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email">
+                            <font>
+                                <Font size="11.0" />
+                            </font>
+                        </Text>
+                        <Button fx:id="btnGoToDashboard" layoutX="402.0" layoutY="35.0" mnemonicParsing="false" style="-fx-background-color: e1d6ff;" text="Go to Dashboard" />
+                  <Text fill="WHITE" layoutX="22.0" layoutY="66.0" strokeType="OUTSIDE" strokeWidth="0.0" text="👤" wrappingWidth="39.9716796875">
+                     <font>
+                        <Font name="System Bold" size="36.0" />
+                     </font>
+                  </Text>
+                    </children>
+                </AnchorPane>
+
+                <!-- Impact Summary -->
+                <AnchorPane layoutX="31.0" layoutY="144.0" prefHeight="108.0" prefWidth="526.0" style="-fx-background-color: ffffff; -fx-background-radius: 10;">
+                    <children>
+                        <Text layoutX="15.0" layoutY="41.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Impact Summary" wrappingWidth="200.0">
+                            <font>
+                                <Font name="System Bold" size="14.0" />
+                            </font>
+                        </Text>
+                        <AnchorPane layoutX="12.0" layoutY="54.0" prefHeight="35.0" prefWidth="501.0" style="-fx-background-color: #d7ebfa; -fx-border-color: #ba96c1; -fx-background-radius: 5; -fx-border-radius: 5;">
+                            <children>
+                                <Text fx:id="txtImpact1" layoutX="20.0" layoutY="23.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Text">
+                                    <font>
+                                        <Font size="15.0" />
+                                    </font>
+                                </Text>
+                            </children>
+                        </AnchorPane>
+                    </children>
+                </AnchorPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

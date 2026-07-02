@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.DonorNotificationPanelController">
+    <children>
+        <AnchorPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #dfe1ff;">
+            <children>
+                <AnchorPane layoutY="1.0" prefHeight="43.0" prefWidth="600.0" style="-fx-background-color: #ffffff;">
+                    <children>
+                        <Text fill="#4b3f6e" layoutX="15.0" layoutY="22.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Volunteer Response Notifications">
+                            <font>
+                                <Font name="System Bold" size="15.0" />
+                            </font>
+                        </Text>
+                        <Button fx:id="btnBack" cancelButton="true" layoutX="540.0" layoutY="9.0" mnemonicParsing="false" style="-fx-background-color: transparent;" text="Back" textFill="#4b3f6e">
+                            <font>
+                                <Font name="Cambria" size="12.0" />
+                            </font>
+                        </Button>
+                    </children>
+                </AnchorPane>
+
+                <Text fill="#4b3f6e" layoutX="26.0" layoutY="60.0" strokeType="OUTSIDE" strokeWidth="0.0" text="See how volunteers have responded to your donation requests">
+                    <font>
+                        <Font size="10.0" />
+                    </font>
+                </Text>
+
+                <!-- Scrollable VBox inside AnchorPane for Scene Builder -->
+                <ScrollPane layoutX="0.0" layoutY="80.0" prefHeight="320.0" prefWidth="600.0" style="-fx-background-color: #dfe1ff;">
+                    <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="300.0" prefWidth="590.0" style="-fx-background-color: #dfe1ff;">
+                            <children>
+                                <VBox fx:id="notificationList" spacing="10" layoutX="10" layoutY="10" prefWidth="570" />
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </ScrollPane>
+
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

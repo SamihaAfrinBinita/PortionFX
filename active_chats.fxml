@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.portion.controllers.ActiveChatsController"
+            prefHeight="454.0" prefWidth="600.0"
+            style="-fx-background-color: #dfe1ff;">
+    <children>
+		<!-- Header -->
+		<AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="60.0" prefWidth="600.0"
+					style="-fx-background-color: #6c5f8d;" AnchorPane.topAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <children>
+                <Text layoutX="20.0" layoutY="35.0" fill="WHITE" text="Active Chats">
+                    <font>
+                        <Font name="System Bold" size="18.0"/>
+                    </font>
+                </Text>
+                <Button fx:id="backButton" layoutX="520.0" layoutY="15.0"
+                        mnemonicParsing="false" prefHeight="30.0" prefWidth="60.0"
+                        style="-fx-background-color: #dfe1ff; -fx-background-radius: 5;"
+                        text="Back" textFill="#4b3a6e"
+                        onAction="#handleBackClick"/>
+            </children>
+        </AnchorPane>
+
+		<!-- Body -->
+		<ScrollPane prefHeight="354.0" prefWidth="560.0"
+					fitToWidth="true" fitToHeight="true" pannable="true" hbarPolicy="NEVER" vbarPolicy="AS_NEEDED"
+					style="-fx-background-color: white; -fx-border-color: #ddd; -fx-border-radius: 5; -fx-background-radius: 5;"
+					AnchorPane.topAnchor="80.0" AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0" AnchorPane.bottomAnchor="20.0">
+            <content>
+				<VBox fx:id="chatList" spacing="10.0" fillWidth="true" style="-fx-padding: 15; -fx-background-color: white;">
+                    <!-- Chat items will be added dynamically -->
+                </VBox>
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>
+
+

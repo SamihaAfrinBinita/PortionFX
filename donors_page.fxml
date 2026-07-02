@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="480" prefWidth="700" style="-fx-background-color: linear-gradient(to bottom right, #5e4b8b, #8e7cc3);" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.DonorsPageController">
+
+    <!-- ===== HEADER ===== -->
+    <StackPane layoutX="254.0" layoutY="13.0" prefHeight="81.0" prefWidth="224.0">
+        <Label prefHeight="58.0" prefWidth="225.0" style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white;                       -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.3, 0, 2);" text="👥 Donors List" />
+    </StackPane>
+
+    <!-- ===== MAIN TABLE CARD ===== -->
+    <StackPane layoutX="25" layoutY="90" prefHeight="360" prefWidth="650" style="-fx-background-color: rgba(255,255,255,0.9);                       -fx-background-radius: 18;                       -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.3, 0, 4);                       -fx-padding: 20;">
+
+        <VBox alignment="TOP_CENTER" spacing="15">
+            <!-- Table Header -->
+            <Label style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #2C3E50;" text="All Registered Donors" />
+
+            <!-- Stylish Table -->
+            <TableView fx:id="donorsTable" prefHeight="280" prefWidth="600" style="-fx-background-color: white;                               -fx-background-radius: 10;                               -fx-border-radius: 10;                               -fx-border-color: #dcdde1;                               -fx-font-size: 14px;">
+                <columns>
+                    <TableColumn fx:id="colName" prefWidth="150" text="Full Name" />
+                    <TableColumn fx:id="colEmail" prefWidth="170" text="Email Address" />
+                    <TableColumn fx:id="colPhone" prefWidth="140" text="Phone" />
+                    <TableColumn fx:id="colDonation" prefWidth="140" text="Total Donation" />
+                </columns>
+            </TableView>
+        </VBox>
+    </StackPane>
+
+    <!-- ===== BACK BUTTON ===== -->
+    <Button fx:id="btnBack" layoutX="608.0" layoutY="41.0" mnemonicParsing="false" style="-fx-background-color: #E74C3C; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8;" text="Back" />
+
+</AnchorPane>

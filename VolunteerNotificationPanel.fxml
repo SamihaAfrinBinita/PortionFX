@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane xmlns="http://javafx.com/javafx/17.0.12"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.portion.controllers.VolunteerNotificationPanelController"
+           prefWidth="600" prefHeight="400">
+
+    <children>
+        <AnchorPane prefWidth="600" prefHeight="400" style="-fx-background-color: #dfe1ff;">
+
+            <!-- Header -->
+            <AnchorPane layoutY="0" prefHeight="43" prefWidth="600" style="-fx-background-color: #ffffff;">
+                <children>
+                    <Text layoutX="15" layoutY="22" text="Donor Response Notifications" fill="#4b3f6e">
+                        <font>
+                            <Font name="System Bold" size="15"/>
+                        </font>
+                    </Text>
+                    <Button fx:id="btnBack" layoutX="502" layoutY="9" mnemonicParsing="false" text="Back" style="-fx-background-color: transparent;" textFill="#4b3f6e">
+                        <font>
+                            <Font name="Cambria" size="12"/>
+                        </font>
+                    </Button>
+                </children>
+            </AnchorPane>
+
+            <!-- Subtitle -->
+            <Text layoutX="26" layoutY="60" text="See how donors have responded to your donation requests" fill="#4b3f6e">
+                <font>
+                    <Font size="10"/>
+                </font>
+            </Text>
+
+            <!-- ScrollPane with VBox for notifications -->
+            <ScrollPane layoutX="0" layoutY="80" prefHeight="320" prefWidth="600" style="-fx-background-color: #dfe1ff;">
+                <content>
+                    <AnchorPane minHeight="0" minWidth="0" prefWidth="590" prefHeight="300" style="-fx-background-color: #dfe1ff;">
+                        <children>
+                            <VBox fx:id="notificationList" spacing="10" layoutX="10" layoutY="10" prefWidth="570"/>
+                        </children>
+                    </AnchorPane>
+                </content>
+            </ScrollPane>
+
+        </AnchorPane>
+    </children>
+</StackPane>

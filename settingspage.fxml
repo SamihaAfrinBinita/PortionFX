@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane fx:id="rootPane"
+            prefHeight="480.0" prefWidth="700.0"
+            style="-fx-background-color: linear-gradient(to bottom right, #5e4b8b, #8e7cc3);"
+            xmlns="http://javafx.com/javafx/24.0.1"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.portion.controllers.SettingsController">
+
+    <!-- ===== HEADER ===== -->
+    <StackPane layoutX="254.0" prefHeight="90.0" prefWidth="194.0" style="-fx-background-color: transparent;">
+        <Label style="-fx-font-size: 30px;
+                      -fx-font-weight: bold;
+                      -fx-text-fill: white;
+                      -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.3, 0, 2);"
+               text="⚙ Settings" />
+    </StackPane>
+
+    <!-- ===== MAIN CONTENT CARD ===== -->
+    <VBox alignment="CENTER"
+          layoutX="16.0" layoutY="82.0"
+          prefHeight="379.0" prefWidth="669.0"
+          spacing="25"
+          style="-fx-background-color: white;
+                 -fx-background-radius: 20;
+                 -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 15, 0.3, 0, 6);
+                 -fx-padding: 35;">
+
+        <!-- THEME SWITCH -->
+        <HBox alignment="CENTER" spacing="15">
+            <Label style="-fx-font-size: 16px; -fx-text-fill: #2C3E50; -fx-font-weight: bold;" text="Theme:" />
+            <Button fx:id="btnLightTheme"
+                    style="-fx-background-color: #f1c40f;
+                           -fx-text-fill: #2C3E50;
+                           -fx-font-weight: bold;
+                           -fx-font-size: 14px;
+                           -fx-background-radius: 10;
+                           -fx-padding: 8 20;"
+                    text="🌞 Light" />
+            <Button fx:id="btnDarkTheme"
+                    style="-fx-background-color: #2C3E50;
+                           -fx-text-fill: white;
+                           -fx-font-weight: bold;
+                           -fx-font-size: 14px;
+                           -fx-background-radius: 10;
+                           -fx-padding: 8 20;"
+                    text="🌙 Dark" />
+        </HBox>
+
+        <!-- USERNAME -->
+        <HBox alignment="CENTER_LEFT" spacing="15">
+            <Label prefWidth="100" style="-fx-font-size: 15px; -fx-text-fill: #34495E; -fx-font-weight: bold;" text="Username:" />
+            <TextField fx:id="txtUsername"
+                       prefWidth="350"
+                       promptText="Enter username"
+                       style="-fx-background-color: #f5f7fa;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #dcdde1;
+                              -fx-border-radius: 8;
+                              -fx-padding: 6 10;" />
+        </HBox>
+
+        <!-- EMAIL -->
+        <HBox alignment="CENTER_LEFT" spacing="15">
+            <Label prefWidth="100" style="-fx-font-size: 15px; -fx-text-fill: #34495E; -fx-font-weight: bold;" text="Email:" />
+            <TextField fx:id="txtEmail"
+                       prefWidth="350"
+                       promptText="Enter email address"
+                       style="-fx-background-color: #f5f7fa;
+                              -fx-background-radius: 8;
+                              -fx-border-color: #dcdde1;
+                              -fx-border-radius: 8;
+                              -fx-padding: 6 10;" />
+        </HBox>
+
+        <!-- PASSWORD -->
+        <HBox alignment="CENTER_LEFT" spacing="15">
+            <Label prefWidth="100" style="-fx-font-size: 15px; -fx-text-fill: #34495E; -fx-font-weight: bold;" text="Password:" />
+            <PasswordField fx:id="txtPassword"
+                           prefWidth="350"
+                           promptText="Enter new password"
+                           style="-fx-background-color: #f5f7fa;
+                                  -fx-background-radius: 8;
+                                  -fx-border-color: #dcdde1;
+                                  -fx-border-radius: 8;
+                                  -fx-padding: 6 10;" />
+        </HBox>
+
+        <!-- SAVE BUTTON -->
+        <Button fx:id="btnSave"
+                style="-fx-background-color: linear-gradient(to right, #3498db, #2980b9);
+                       -fx-text-fill: white;
+                       -fx-font-size: 16px;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 10;
+                       -fx-padding: 10 30;
+                       -fx-cursor: hand;
+                       -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 6, 0.3, 0, 2);"
+                text="💾 Save Changes" />
+    </VBox>
+
+    <!-- ===== BACK BUTTON ===== -->
+    <Button fx:id="btnBack"
+            layoutX="620.0" layoutY="45.0"
+            mnemonicParsing="false"
+            text="Back"
+            style="-fx-background-color: #E74C3C;
+                   -fx-text-fill: white;
+                   -fx-font-weight: bold;
+                   -fx-background-radius: 8;" />
+</AnchorPane>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="470.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to bottom right, #5e4b8b, #8e7cc3);" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.ReportsController">
+
+    <!-- ===== HEADER ===== -->
+    <StackPane layoutX="184.0" layoutY="-13.0" prefHeight="80" prefWidth="333.0">
+        <Label style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: white; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 8, 0.3, 0, 2);" text="📊 Reports and Analytics" StackPane.alignment="CENTER_LEFT" />
+    </StackPane>
+
+    <!-- ===== MAIN CARD AREA ===== -->
+    <StackPane layoutX="25" layoutY="90" prefHeight="360" prefWidth="650" style="-fx-background-color: rgba(255,255,255,0.92);                       -fx-background-radius: 18;                       -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 12, 0.3, 0, 4);                       -fx-padding: 20;">
+
+        <VBox alignment="TOP_CENTER" spacing="15">
+
+            <!-- ===== BAR CHART ===== -->
+            <BarChart fx:id="donationChart" prefHeight="280" prefWidth="600" style="-fx-background-color: transparent;">
+                <xAxis>
+                    <CategoryAxis label="Months" />
+                </xAxis>
+                <yAxis>
+                    <NumberAxis label="Donations" />
+                </yAxis>
+            </BarChart>
+            <PieChart fx:id="activeUsersPie" managed="false" prefHeight="220" prefWidth="600" visible="false" />
+            <PieChart fx:id="completionPie" managed="false" prefHeight="220" prefWidth="600" visible="false" />
+            <PieChart fx:id="hourlyPie" managed="false" prefHeight="220" prefWidth="600" visible="false" />
+            <PieChart fx:id="authPie" managed="false" prefHeight="220" prefWidth="600" visible="false" />
+
+        </VBox>
+    </StackPane>
+
+    <!-- ===== BACK BUTTON ===== -->
+    <Button fx:id="btnBack" layoutX="604.0" layoutY="54.0" mnemonicParsing="false" style="-fx-background-color: #E74C3C;                    -fx-text-fill: white;                    -fx-font-weight: bold;                    -fx-background-radius: 8;" text="Back" />
+     <MenuButton fx:id="reportMenu" layoutX="46.0" layoutY="50.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="108.0" style="-fx-background-color: #ffffff; -fx-background-radius: 8; -fx-text-fill: #2C3E50; -fx-font-weight: bold;" text="Select Report">
+         <items>
+             <MenuItem fx:id="miMonthlyOverview" mnemonicParsing="false" text="Monthly Donation Overview" />
+             <MenuItem fx:id="miActiveUsers" mnemonicParsing="false" text="Active Users" />
+             <MenuItem fx:id="miGrowthMetrics" mnemonicParsing="false" text="Growth Metrics" />
+             <MenuItem fx:id="miPeakHours" mnemonicParsing="false" text="Peak Donation Hours" />
+             <MenuItem fx:id="miAuthStats" mnemonicParsing="false" text="Login/Signup Stats" />
+         </items>
+     </MenuButton>
+
+</AnchorPane>

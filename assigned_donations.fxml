@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="460.0" prefWidth="600.0" style="-fx-background-color: linear-gradient(to bottom right, #f5f7ff, #e7e9ff);" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.AssignDonationController">
+
+    <children>
+
+        <!-- 🔹 Top Bar -->
+        <AnchorPane layoutX="-10.0" layoutY="-8.0" prefHeight="79.0" prefWidth="616.0" style="-fx-background-color: linear-gradient(to right, #4b3a6e, #6c5f8d);" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+            <children>
+
+                <!-- ✅ Back Button properly linked -->
+                <Button fx:id="btnBack" layoutX="521.0" layoutY="23.0" mnemonicParsing="false" onAction="#handleBackClick" prefHeight="35.0" prefWidth="56.0" style="-fx-background-color: rgba(255,255,255,0.18); -fx-background-radius: 8; -fx-text-fill: white; -fx-border-color: rgba(255,255,255,0.35); -fx-border-radius: 8;" text="Back" textFill="WHITE" />
+            </children>
+        </AnchorPane>
+
+        <!-- 🔹 Title -->
+        <Label layoutX="21.0" layoutY="14.0" prefHeight="35.0" prefWidth="235.0" text="Assigned Donations" textFill="WHITE">
+            <font>
+                <Font name="Segoe UI Semibold" size="24.0" />
+            </font>
+        </Label>
+
+        <!-- 🔹 Content Area wrapped in ScrollPane -->
+        <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" layoutY="71.0" prefHeight="369.0" prefWidth="606.0" vbarPolicy="AS_NEEDED" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <content>
+                <!-- Keep fx:id and AnchorPane to match controller field type -->
+                <AnchorPane fx:id="assignedDonationList" prefWidth="580.0" style="-fx-background-color: transparent; -fx-padding: 16;">
+                    <effect>
+                        <DropShadow color="#00000022" offsetX="0.0" offsetY="2.0" radius="12.0" />
+                    </effect>
+                </AnchorPane>
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>

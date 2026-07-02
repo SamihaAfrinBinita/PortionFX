@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.portion.controllers.DonorProfileController">
+    <children>
+        <AnchorPane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #ba96c1;">
+            <children>
+                <ScrollPane prefHeight="400.0" prefWidth="600.0">
+                    <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #dfe1ff;">
+                            <children>
+                                <!-- Profile Section -->
+                                <AnchorPane layoutX="24.0" layoutY="43.0" prefHeight="87.0" prefWidth="543.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10; -fx-border-color: #4b3f6e; -fx-border-radius: 10;">
+                                    <children>
+                                        <Circle fx:id="profileCircle" fill="DODGERBLUE" layoutX="48.0" layoutY="43.0" radius="27.0" stroke="TRANSPARENT" strokeType="INSIDE" style="-fx-fill: #ba96c1;" />
+                                        <Text fx:id="nameText" fill="#4b3f6e" layoutX="95.0" layoutY="32.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name">
+                                            <font>
+                                                <Font name="System Bold" size="22.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="emailText" layoutX="97.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Email">
+                                            <font>
+                                                <Font size="11.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="numberText" layoutX="97.0" layoutY="73.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number">
+                                            <font>
+                                                <Font size="11.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fill="WHITE" layoutX="31.0" layoutY="60.0" strokeType="OUTSIDE" strokeWidth="0.0" text="👤">
+                                            <font>
+                                                <Font size="34.0" />
+                                            </font>
+                                        </Text>
+                                        <Button fx:id="btnEditProfile" layoutX="450.0" layoutY="15.0" prefHeight="30.0" prefWidth="80.0" style="-fx-background-color: #3498DB; -fx-text-fill: white; -fx-background-radius: 5;" text="Edit Profile" />
+                                    </children>
+                                </AnchorPane>
+
+                                <!-- Donation History Section -->
+                                <AnchorPane layoutX="24.0" layoutY="141.0" prefHeight="180.0" prefWidth="543.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;">
+                                    <children>
+                                        <AnchorPane layoutX="24.0" layoutY="51.0" opacity="0.12" prefHeight="58.0" prefWidth="220.0" style="-fx-background-color: #298e1e; -fx-background-radius: 10;" />
+                                        <Text fill="#4b3f6e" layoutX="17.0" layoutY="29.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Donation History">
+                                            <font>
+                                                <Font name="System Bold" size="14.0" />
+                                            </font>
+                                        </Text>
+                                        <Line endX="-100.0" endY="26.6" layoutX="125.0" layoutY="66.0" startX="-100.0" stroke="#298e1e" strokeWidth="3.0" />
+                                        <Line endX="-100.0" endY="26.6" layoutX="397.0" layoutY="66.0" startX="-100.0" stroke="#1e6ca4" strokeWidth="3.0" />
+
+                                        <Button fx:id="viewAllDonationButton" alignment="CENTER" contentDisplay="CENTER" layoutX="280.0" layoutY="130.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: #4b3f6e; -fx-background-radius: 10; -fx-text-fill: white;" text="View All Donation" textAlignment="CENTER" textOverrun="CENTER_ELLIPSIS" />
+                                        <Button fx:id="newDonationButton" alignment="CENTER" contentDisplay="CENTER" layoutX="114.0" layoutY="131.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="150.0" style="-fx-background-color: #27AE60; -fx-background-radius: 10; -fx-text-fill: white;" text="New Donation" textAlignment="CENTER" textOverrun="CENTER_ELLIPSIS" />
+
+                                        <Text fx:id="donation1Text" layoutX="38.0" layoutY="65.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Text">
+                                            <font>
+                                                <Font size="11.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="donation2Text" layoutX="39.0" layoutY="79.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Text">
+                                            <font>
+                                                <Font size="10.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="donation3Text" layoutX="315.0" layoutY="79.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Text">
+                                            <font>
+                                                <Font size="11.0" />
+                                            </font>
+                                        </Text>
+                                        <AnchorPane layoutX="296.0" layoutY="50.0" opacity="0.12" prefHeight="58.0" prefWidth="220.0" style="-fx-background-color: #1e6ca4; -fx-background-radius: 10;" />
+                                        
+                                        <!-- Impact Statistics -->
+                                        <Text fx:id="impact1Text" layoutX="38.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="100+ Meals">
+                                            <font>
+                                                <Font size="10.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="impact2Text" layoutX="38.0" layoutY="104.0" strokeType="OUTSIDE" strokeWidth="0.0" text="25 Families">
+                                            <font>
+                                                <Font size="10.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="impact3Text" layoutX="315.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="30 Kids">
+                                            <font>
+                                                <Font size="10.0" />
+                                            </font>
+                                        </Text>
+                                        <Text fx:id="impact4Text" layoutX="315.0" layoutY="103.0" strokeType="OUTSIDE" strokeWidth="0.0" text="15 Projects">
+                                            <font>
+                                                <Font size="10.0" />
+                                            </font>
+                                        </Text>
+                                    </children>
+                                </AnchorPane>
+
+                                <!-- Bottom Buttons -->
+                                <AnchorPane layoutX="23.0" layoutY="328.0" prefHeight="58.0" prefWidth="545.0" style="-fx-background-color: #ffffff; -fx-background-radius: 10;" />
+                                <Button fx:id="btnBack" cancelButton="true" layoutX="530.0" layoutY="8.0" style="-fx-background-color: transparent; -fx-border-color: #4b3f6e; -fx-border-radius: 20;" text="Back" textFill="#4b3f6e" />
+
+                            </children>
+                        </AnchorPane>
+                    </content>
+                </ScrollPane>
+            </children>
+        </AnchorPane>
+    </children>
+</StackPane>

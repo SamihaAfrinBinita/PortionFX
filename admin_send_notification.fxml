@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17.0.12"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.portion.controllers.AdminSendNotificationController"
+            prefHeight="420.0" prefWidth="640.0"
+            style="-fx-background-color: #dfe1ff;">
+    <children>
+        <AnchorPane layoutX="0.0" layoutY="0.0" prefHeight="56.0" prefWidth="640.0" style="-fx-background-color: #4b3f6e;">
+            <children>
+                <Text fill="WHITE" layoutX="20.0" layoutY="35.0" text="Compose Notification">
+                    <font><Font name="System Bold" size="18.0" /></font>
+                </Text>
+                <Button fx:id="btnBack" layoutX="560.0" layoutY="14.0" text="Back" style="-fx-background-color: #dfe1ff; -fx-background-radius: 6;" onAction="#handleBack" />
+            </children>
+        </AnchorPane>
+
+        <VBox layoutX="20.0" layoutY="70.0" spacing="10" prefWidth="600.0">
+            <children>
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Title" prefWidth="80" />
+                        <TextField fx:id="titleField" promptText="Enter title" prefWidth="480" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Message" prefWidth="80" />
+                        <TextArea fx:id="messageArea" prefRowCount="4" wrapText="true" promptText="Type message..." prefWidth="480" />
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Priority" prefWidth="80" />
+                        <ChoiceBox fx:id="priorityChoice">
+                            <items>
+                                <FXCollections fx:factory="observableArrayList">
+                                    <String fx:value="LOW" />
+                                    <String fx:value="MEDIUM" />
+                                    <String fx:value="HIGH" />
+                                </FXCollections>
+                            </items>
+                        </ChoiceBox>
+                    </children>
+                </HBox>
+
+                <HBox spacing="10">
+                    <children>
+                        <Label text="Recipients" prefWidth="80" />
+                        <ChoiceBox fx:id="roleChoice">
+                            <items>
+                                <FXCollections fx:factory="observableArrayList">
+                                    <String fx:value="All Users" />
+                                    <String fx:value="DONOR" />
+                                    <String fx:value="VOLUNTEER" />
+                                </FXCollections>
+                            </items>
+                        </ChoiceBox>
+                        <CheckBox fx:id="cbTargetSpecific" text="Target specific emails" />
+                        <TextField fx:id="emailsField" promptText="Comma-separated emails" prefWidth="260" />
+                    </children>
+                </HBox>
+
+                <Label text="Select DONOR or VOLUNTEER when targeting specific emails." style="-fx-font-size: 11; -fx-text-fill: #6c5f8d;" />
+
+                <HBox spacing="10">
+                    <children>
+                        <Region HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnSend" text="Send" onAction="#handleSend" style="-fx-background-color: #4b3f6e; -fx-text-fill: white; -fx-background-radius: 6; -fx-padding: 8 16;" />
+                    </children>
+                </HBox>
+
+                <Label fx:id="statusLabel" textFill="#4b3f6e" />
+            </children>
+            <padding><Insets topRightBottomLeft="10" /></padding>
+        </VBox>
+    </children>
+</AnchorPane>
